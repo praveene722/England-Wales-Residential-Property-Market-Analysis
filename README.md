@@ -1,4 +1,5 @@
 # England & Wales Residential Property Market Analysis (2020–2025)
+<<<<<<< HEAD
 
 **Contents**
 
@@ -333,3 +334,5 @@ _Source: Supporting SQL analysis — seasonality comparison, 2022–2024._
 - **Seasonality:** Pandemic restrictions and tax deadlines affect monthly averages. March-excluded and 2022–2024 comparisons test sensitivity, not formal seasonal adjustment or definitive demand.
 - **Metric relationships:** Value equals volume × mean price. Their association is partly mechanical, not independent causal evidence. Property type, build status and regional contributions overlap; do not sum across dimensions.
 - **Interpretation and implementation:** Recorded transactions measure completed sales, not company revenue, enquiries, available stock, conversion, liquidity or demand. Sector weakness does not establish company underperformance. Interventions require internal evidence and evaluation before wider implementation. External factors provide context, not quantified causal effects; historical prices/premiums do not establish future returns or development profitability.
+=======
+>>>>>>> 5de9b608e5becdfb8aabf949212b19fb0ae96366
