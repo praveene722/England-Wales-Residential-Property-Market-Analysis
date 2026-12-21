@@ -50,7 +50,7 @@ This analysis uses HM Land Registry Price Paid Data (2020–2025) to help the Ex
 
 ## Executive Summary
 
-Between 2020 and 2025, England and Wales recorded 4,999,352 standard residential property transactions worth £1.79 trillion, with a median sale price of £282,500. Despite rising prices, sales activity remained below its 2021 peak, and the recovery varied considerably by property type, build status and region. Exceptional tax-related fluctuations and recurring seasonality also have implications for commercial and operational planning.
+Between 2020 and 2025, England and Wales recorded 4,999,352 standard residential property transactions worth £1.79 trillion, with a median sale price of £282,500. The market experienced three distinct phases: expansion (2020–2021), contraction (2021–2023) and partial recovery (2023–2025). Despite rising prices, transaction volumes remained below their 2021 peak, with recovery varying considerably across property types, build statuses and regions. Exceptional tax-related fluctuations in 2021 and 2025, alongside recurring seasonal patterns observed during 2022–2024, also have implications for commercial and operational planning.
 
 ### Key Findings
 
