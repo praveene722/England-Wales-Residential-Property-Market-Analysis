@@ -40,7 +40,7 @@
 ### Project Resources
 
 <ul>
-<li><div align="justify">Download and view the interactive dashboard along with associated pivot tables: <a href="03_Dashboard/E%26W_Residential_Property_Market_Dashboard.xlsx">Excel dashboard</a>.</div></li>
+<li><div align="justify">See the interactive dashboard: <a href="03_Dashboard/E%26W_Residential_Property_Market_Dashboard.xlsx">Excel dashboard</a>.</div></li>
 <li><div align="justify">See the raw data: <a href="01_Raw_Data/Data_Source.md">Data Source</a>.</div></li>
 <li><div align="justify">See the SQL queries for data preparation, cleaning, validation and modelling: <a href="02_Data_Preparation/">Data preparation</a>.</div></li>
 <li><div align="justify">See the SQL queries for the supporting analysis and calculations: <a href="04_Supporting_Analysis_and_Documentation/">Supporting analysis</a>.</div></li>
@@ -81,9 +81,9 @@
 
 ## Dataset Structure and ERD
 
-<p align="justify">HM Land Registry’s six annual Price Paid Data files are imported, cleaned and mapped to regions in SQL Server; the consolidated reporting view feeds the Excel Data Model at transaction level. The Excel Data Model has an active one-to-many, single-direction relationship from Dim_Date to vw_Excel_Reporting and three disconnected reporting selectors. Dashed arrows indicate data lineage and the county lookup, which is not an enforced foreign key.</p>
+<p align="justify">The HM Land Registry Price Paid Data files were imported, cleaned and validated in SQL Server, producing a reporting dataset of 4,999,352 transaction-level observations (2020–2025). The consolidated reporting view was imported into Excel, where it was connected to a shared date dimension through an active one-to-many relationship alongside three disconnected support tables.</p>
 
-<p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="Simplified data pipeline and logical ERD from annual source files through SQL Server to Excel Data Model" width="900"></a></p>
+<p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="End-to-end data lineage and Excel entity relationship diagram" width="780"></a></p>
 
 ## Insights Deep-Dive
 
@@ -525,7 +525,7 @@
 <td width="50%" valign="top">
 
 <ul>
-<li><div align="justify"><strong>Scope and coverage:</strong> England and Wales (nine English regions and Wales), 1 January 2020–31 December 2025; 4,999,352 transaction-level observations in the cleaned dataset. Category A standard price-paid sales cover detached, semi-detached, terraced and flat/maisonette properties. Adding Category B within these types raised volume 12.83% and value 9.77%, reducing median price 3.36%. Including all property types (including Other) raised volume 19.60% and value 31.85%, reducing median price 3.01%, relative to Category A. Category A preserves a consistent standard residential scope; Category B includes additional transaction circumstances and Other is not limited to standard residential property. IDs were not explicitly deduplicated. Registration delays may leave recent data, particularly new builds and 2025, incomplete or revised. (<a href="https://www.gov.uk/guidance/about-the-price-paid-data">HM Land Registry Price Paid Data definitions</a>).</div></li>
+<li><div align="justify"><strong>Scope and coverage:</strong> England and Wales (nine English regions and Wales), 1 January 2020–31 December 2025; 4,999,352 transaction-level observations in the cleaned analytical dataset. Category A standard price-paid sales cover detached, semi-detached, terraced and flat/maisonette properties. Adding Category B within these types raised volume 12.83% and value 9.77%, reducing median price 3.36%. Including all property types (including Other) raised volume 19.60% and value 31.85%, reducing median price 3.01%, relative to Category A. Category A preserves a consistent standard residential scope; Category B includes additional transaction circumstances and Other is not limited to standard residential property. IDs were not explicitly deduplicated. Registration delays may leave recent data, particularly new builds and 2025, incomplete or revised. (<a href="https://www.gov.uk/guidance/about-the-price-paid-data">HM Land Registry Price Paid Data definitions</a>).</div></li>
 <li><div align="justify"><strong>Pricing and samples:</strong> Nominal medians and unadjusted premiums do not control for inflation, size, condition, specification or precise location. Sales mix and small samples affect comparisons. Prices range from £1 to £74,933,000. The 1.5× IQR rule flags 282,510 transactions (5.65%) above £782,000; the flags identify statistical outliers for review rather than prove errors. Extreme positive prices remain in scope; medians limit their influence, while totals remain sensitive to unusually high prices.</div></li>
 <li><div align="justify"><strong>Seasonality:</strong> Pandemic restrictions and tax deadlines affect monthly averages. March-excluded and 2022–2024 comparisons test sensitivity, not formal seasonal adjustment or definitive demand.</div></li>
 </ul>
