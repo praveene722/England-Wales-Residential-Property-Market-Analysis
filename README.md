@@ -26,75 +26,75 @@
 
 ## Project Background
 
-<p align="justify">This analysis uses HM Land Registry Price Paid Data (2020–2025) to help senior leadership at housebuilders, residential property investment and asset managers, land and development managers, and residential estate agency and new homes sales professionals assess residential property prices, sales activity and transaction value across England and Wales.</p>
+<p align="left">This analysis uses HM Land Registry Price Paid Data (2020–2025) to help senior leadership at housebuilders, residential property investment and asset managers, land and development managers, and residential estate agency and new homes sales professionals assess residential property prices, sales activity and transaction value across England and Wales.</p>
 
 ### Business Objectives
 
 <ul>
-<li><div align="justify"><strong>Evaluate market performance:</strong> Benchmark median sale price, transaction volume and value through expansion, contraction and recovery.</div></li>
-<li><div align="justify"><strong>Identify opportunities and risks:</strong> Compare regional and segment performance and market concentration to guide further commercial and investment assessment.</div></li>
-<li><div align="justify"><strong>Inform pricing and development:</strong> Benchmark prices by region, property type and build status; screen potential development opportunities for feasibility.</div></li>
-<li><div align="justify"><strong>Support operational planning:</strong> Use recurring seasonality and exceptional fluctuations to inform targets, campaigns and resources.</div></li>
+<li><div align="left"><strong>Evaluate market performance:</strong> Benchmark median sale price, transaction volume and value through expansion, contraction and recovery.</div></li>
+<li><div align="left"><strong>Identify opportunities and risks:</strong> Compare regional and segment performance and market concentration to guide further commercial and investment assessment.</div></li>
+<li><div align="left"><strong>Inform pricing and development:</strong> Benchmark prices by region, property type and build status; screen potential development opportunities for feasibility.</div></li>
+<li><div align="left"><strong>Support operational planning:</strong> Use recurring seasonality and exceptional fluctuations to inform targets, campaigns and resources.</div></li>
 </ul>
 
 ### Project Resources
 
 <ul>
-<li><div align="justify">See the interactive dashboard: <a href="03_Dashboard/E%26W_Residential_Property_Market_Dashboard.xlsx">Excel dashboard</a>.</div></li>
-<li><div align="justify">See the raw data: <a href="01_Raw_Data/Data_Source.md">Data Source</a>.</div></li>
-<li><div align="justify">See the SQL queries for data preparation, cleaning, validation and modelling: <a href="02_Data_Preparation/">Data preparation</a>.</div></li>
-<li><div align="justify">See the SQL queries for the supporting analysis and calculations: <a href="04_Supporting_Analysis/">Supporting analysis</a>.</div></li>
-<li><div align="justify">See the project setup and methodology, data quality checks, insights and recommendations: <a href="05_Documentation/E%26W_Residential_Property_Project_Documentation.xlsx">Project documentation</a>.</div></li>
+<li><div align="left">Download and view the interactive dashboard along with associated pivot tables: <a href="03_Dashboard/E%26W_Residential_Property_Market_Dashboard.xlsx">Excel dashboard</a>.</div></li>
+<li><div align="left">See the raw data: <a href="01_Raw_Data/Data_Source.md">Data Source</a>.</div></li>
+<li><div align="left">See the SQL queries for data preparation, cleaning, validation and modelling: <a href="02_Data_Preparation/">Data preparation</a>.</div></li>
+<li><div align="left">See the SQL queries for the supporting analysis and calculations: <a href="04_Supporting_Analysis/">Supporting analysis</a>.</div></li>
+<li><div align="left">See the project setup and methodology, data quality checks, insights and recommendations: <a href="05_Documentation/E%26W_Residential_Property_Project_Documentation.xlsx">Project documentation</a>.</div></li>
 </ul>
 
 ## North Star Metrics
 
 <ul>
-<li><div align="justify"><strong>Median Sale Price (£):</strong> Median transaction price, limiting the influence of outliers.</div></li>
-<li><div align="justify"><strong>Transaction Volume:</strong> Number of recorded residential sales, measuring completed transaction activity.</div></li>
-<li><div align="justify"><strong>Transaction Value (£):</strong> Combined sale value, measuring the market’s financial scale.</div></li>
+<li><div align="left"><strong>Median Sale Price (£):</strong> Median transaction price, limiting the influence of outliers.</div></li>
+<li><div align="left"><strong>Transaction Volume:</strong> Number of recorded residential sales, measuring completed transaction activity.</div></li>
+<li><div align="left"><strong>Transaction Value (£):</strong> Combined sale value, measuring the market’s financial scale.</div></li>
 </ul>
 
 ## Executive Summary
 
-<p align="justify">The analytical dataset for England and Wales contains 4,999,352 standard residential property transactions in 2020–2025 worth £1.79 trillion, with a median sale price of £282,500. The market experienced three distinct phases: expansion (2020–2021), contraction (2021–2023) and partial recovery (2023–2025). Despite rising prices, transaction volumes remained below their 2021 peak, with recovery varying considerably across property types, build statuses and regions. Exceptional fluctuations coinciding with tax deadlines in 2021 and 2025, alongside recurring seasonal patterns observed during 2022–2024, also have implications for commercial and operational planning.</p>
+<p align="left">The analytical dataset for England and Wales contains 4,999,352 standard residential property transactions in 2020–2025 worth £1.79 trillion, with a median sale price of £282,500. The market experienced three distinct phases: expansion (2020–2021), contraction (2021–2023) and partial recovery (2023–2025). Despite rising prices, transaction volumes remained below their 2021 peak, with recovery varying considerably across property types, build statuses and regions. Exceptional fluctuations coinciding with tax deadlines in 2021 and 2025, alongside recurring seasonal patterns observed during 2022–2024, also have implications for commercial and operational planning.</p>
 
 ### Key Findings
 
 <ul>
-<li><div align="justify"><strong>Incomplete market recovery:</strong> Median prices rose by 14.56% between 2020 and 2025, but 2025 volume remained 28.31% below its 2021 peak. Excluding March from both years changes 2025 annual volume growth from +2.17% to −6.85%.</div></li>
-<li><div align="justify"><strong>Uneven property type recovery:</strong> Semi-detached and terraced homes contributed 74.48% of net volume recovery in 2023–2025. Flat/maisonette volume fell 4.74% and value fell 9.74%; London accounted for 63.20% of the net flat/maisonette value decline.</div></li>
-<li><div align="justify"><strong>New-build premiums varied:</strong> New builds had a 24.83% median price premium in 2025, but full-period differences ranged from a 5.52% detached discount to a 51.56% flat/maisonette premium. Recorded new-build volume fell by 49.95% in 2023–2025, potentially affected by registration delays.</div></li>
-<li><div align="justify"><strong>Regional concentration and growth:</strong> Between 2020 and 2025, median price growth in Wales (+25.43%) and the North West (+25.00%) exceeded the market (+14.56%). London and the South East represented 42.14% of total transaction value and 43.99% of the 2021–2023 value decline; in 2025 London was the only region with declining value (−3.75%).</div></li>
-<li><div align="justify"><strong>Recurring seasonal patterns:</strong> In 2022–2024, August led average volume in eight regions; January was weakest in all ten. August averaged 41.26% more transactions than January.</div></li>
+<li><div align="left"><strong>Incomplete market recovery:</strong> Median prices rose by 14.56% between 2020 and 2025, but 2025 volume remained 28.31% below its 2021 peak. Excluding March from both years changes 2025 annual volume growth from +2.17% to −6.85%.</div></li>
+<li><div align="left"><strong>Uneven property type recovery:</strong> Semi-detached and terraced homes contributed 74.48% of net volume recovery in 2023–2025. Flat/maisonette volume fell 4.74% and value fell 9.74%; London accounted for 63.20% of the net flat/maisonette value decline.</div></li>
+<li><div align="left"><strong>New-build premiums varied:</strong> New builds had a 24.83% median price premium in 2025, but full-period differences ranged from a 5.52% detached discount to a 51.56% flat/maisonette premium. Recorded new-build volume fell by 49.95% in 2023–2025, potentially affected by registration delays.</div></li>
+<li><div align="left"><strong>Regional concentration and growth:</strong> Between 2020 and 2025, median price growth in Wales (+25.43%) and the North West (+25.00%) exceeded the market (+14.56%). London and the South East represented 42.14% of total transaction value and 43.99% of the 2021–2023 value decline; in 2025 London was the only region with declining value (−3.75%).</div></li>
+<li><div align="left"><strong>Recurring seasonal patterns:</strong> In 2022–2024, August led average volume in eight regions; January was weakest in all ten. August averaged 41.26% more transactions than January.</div></li>
 </ul>
 
 ### Key Recommendations
 
 <ul>
-<li><div align="justify"><strong>Strategy and capital planning — Managing Directors, Finance Directors and Property Investment Managers:</strong> Assess growth targets and capital commitments against price, volume and value; review portfolio risks quarterly.</div></li>
-<li><div align="justify"><strong>Market recovery — Estate Agency Branch Managers and Residential Sales Managers:</strong> Use full-year and March-excluded growth as market scenarios; set local targets using comparable seasonal baselines and internal sales pipelines.</div></li>
-<li><div align="justify"><strong>Property type performance — Land and Development Managers, Estate Agency Branch Managers and Residential Valuers:</strong> Screen stronger house segments for local feasibility and investigate flat/maisonette underperformance using internal sales and pricing evidence.</div></li>
-<li><div align="justify"><strong>Development and pricing — Development Managers, Commercial Managers and New Homes Sales Managers:</strong> Set segment-specific new-build benchmarks and reconcile recorded sales with internal reservations and completions before expanding development.</div></li>
-<li><div align="justify"><strong>Regional exposure — Property Investment and Asset Managers:</strong> Assess diversification opportunities and review exposure to London and the South East against local sales activity and risk limits.</div></li>
-<li><div align="justify"><strong>Operational planning — Estate Agency Branch Managers, Sales and Marketing Managers, and Sales Progression Managers:</strong> Align staffing and campaigns with recurring seasonality, allowing for enquiry-to-completion lead times; evaluate interventions using conversion and completed sales.</div></li>
+<li><div align="left"><strong>Strategy and capital planning — Managing Directors, Finance Directors and Property Investment Managers:</strong> Assess growth targets and capital commitments against price, volume and value; review portfolio risks quarterly.</div></li>
+<li><div align="left"><strong>Market recovery — Estate Agency Branch Managers and Residential Sales Managers:</strong> Use full-year and March-excluded growth as market scenarios; set local targets using comparable seasonal baselines and internal sales pipelines.</div></li>
+<li><div align="left"><strong>Property type performance — Land and Development Managers, Estate Agency Branch Managers and Residential Valuers:</strong> Screen stronger house segments for local feasibility and investigate flat/maisonette underperformance using internal sales and pricing evidence.</div></li>
+<li><div align="left"><strong>Development and pricing — Development Managers, Commercial Managers and New Homes Sales Managers:</strong> Set segment-specific new-build benchmarks and reconcile recorded sales with internal reservations and completions before expanding development.</div></li>
+<li><div align="left"><strong>Regional exposure — Property Investment and Asset Managers:</strong> Assess diversification opportunities and review exposure to London and the South East against local sales activity and risk limits.</div></li>
+<li><div align="left"><strong>Operational planning — Estate Agency Branch Managers, Sales and Marketing Managers, and Sales Progression Managers:</strong> Align staffing and campaigns with recurring seasonality, allowing for enquiry-to-completion lead times; evaluate interventions using conversion and completed sales.</div></li>
 </ul>
 
 ## Dataset Structure and ERD
 
-<p align="justify">The HM Land Registry Price Paid Data files were imported, cleaned and validated in SQL Server, producing a reporting dataset of 4,999,352 transaction-level observations (2020–2025). The consolidated reporting view was imported into Excel, where it was connected to a shared date dimension through an active one-to-many relationship alongside three disconnected support tables.</p>
+<p align="left">The HM Land Registry Price Paid Data files were imported, cleaned and validated in SQL Server, producing a reporting dataset of 4,999,352 transaction-level observations (2020–2025). The consolidated reporting view was imported into Excel, where it was connected to a shared date dimension through an active one-to-many relationship alongside three disconnected support tables.</p>
 
 <p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="End-to-end data lineage and Excel entity relationship diagram" width="780"></a></p>
 
 ## Insights Deep-Dive
 
-<p align="justify"><em>Figures are rounded; pp denotes percentage points. Supporting SQL analysis contains the underlying comparisons and calculations. Tables show selected rows and columns from the SQL query results, retaining the returned column names and values.</em></p>
+<p align="left"><em>Figures are rounded; pp denotes percentage points. Supporting SQL analysis contains the underlying comparisons and calculations. Tables show selected rows and columns from the SQL query results, retaining the returned column names and values.</em></p>
 
 ### 1. Market Trends and Growth Rates
 
 <p align="center"><a href="assets/north-star-metrics.png"><img src="assets/north-star-metrics.png" alt="Median sale price, transaction volume and transaction value KPIs" width="1200"></a></p>
 
-<p align="justify">Monthly averages were 69,435 transactions and £24.92 billion. The full-period mean price (£358,851.96) exceeded the median (£282,500), consistent with a right-skewed price distribution. By 2025, median prices exceeded their 2021 level while recorded sales remained below their 2021 peak; exceptional months partly explain the recent recovery.</p>
+<p align="left">Monthly averages were 69,435 transactions and £24.92 billion. The full-period mean price (£358,851.96) exceeded the median (£282,500), consistent with a right-skewed price distribution. By 2025, median prices exceeded their 2021 level while recorded sales remained below their 2021 peak; exceptional months partly explain the recent recovery.</p>
 
 #### Median Sale Price — growth moderates after 2022
 
@@ -155,13 +155,13 @@
 </table>
 
 <ul>
-<li><div align="justify"><strong>Incomplete recovery:</strong> Volume fell 34.85% to 708,010 in 2023, recovering 10.05% by 2025 but remaining 28.31% below 2021. Semi-detached and terraced homes led recovery; the South East and East of England contributed 35.45% of net growth. Higher borrowing costs may have contributed to weaker housing activity (Bank of England, November 2023).</div></li>
+<li><div align="left"><strong>Incomplete recovery:</strong> Volume fell 34.85% to 708,010 in 2023, recovering 10.05% by 2025 but remaining 28.31% below 2021. Semi-detached and terraced homes led recovery; the South East and East of England contributed 35.45% of net growth. Higher borrowing costs may have contributed to weaker housing activity (Bank of England, November 2023).</div></li>
 </ul>
 
-<p align="justify">Anomaly screening ranked all 72 months and compared MoM and YoY growth. March 2025 ranked fourth (123,129; +88.60% from February), followed by April’s 72.55% fall. In the 2021–2025 year-on-year comparisons, March 2025 was the only month whose exclusion from both comparison years reversed the direction of annual growth.</p>
+<p align="left">Anomaly screening ranked all 72 months and compared MoM and YoY growth. March 2025 ranked fourth (123,129; +88.60% from February), followed by April’s 72.55% fall. In the 2021–2025 year-on-year comparisons, March 2025 was the only month whose exclusion from both comparison years reversed the direction of annual growth.</p>
 
 <ul>
-<li><div align="justify"><strong>2025 growth sensitivity:</strong> March added 64,723 transactions YoY against annual net growth of 16,512 (391.98% of net annual growth, as the other 11 months together offset much of the increase). March volume rose 110.82%, potentially reflecting purchases brought forward ahead of England’s April Stamp Duty changes (UK HPI, March 2025). London’s volume rose 168.66%; London and the South East contributed 35.17% of March growth.</div></li>
+<li><div align="left"><strong>2025 growth sensitivity:</strong> March added 64,723 transactions YoY against annual net growth of 16,512 (391.98% of net annual growth, as the other 11 months together offset much of the increase). March volume rose 110.82%, potentially reflecting purchases brought forward ahead of England’s April Stamp Duty changes (UK HPI, March 2025). London’s volume rose 168.66%; London and the South East contributed 35.17% of March growth.</div></li>
 </ul>
 
 <table width="100%">
@@ -224,7 +224,7 @@
 
 ### 2. Property Type Performance
 
-<p align="justify">Uneven 2023–2025 volume recovery (+10.05%) reflects stronger house sales offsetting continued flat/maisonette weakness.</p>
+<p align="left">Uneven 2023–2025 volume recovery (+10.05%) reflects stronger house sales offsetting continued flat/maisonette weakness.</p>
 
 #### Median Sale Price by Property Type — houses outpace flats
 
@@ -342,12 +342,12 @@
 </table>
 
 <ul>
-<li><div align="justify"><strong>Transaction composition:</strong> Detached made up 47.32% of new-build versus 24.84% of existing sales in 2025. The larger detached share may partly explain the overall premium despite the detached new-build discount; its effect is not isolated.</div></li>
-<li><div align="justify"><strong>Regional variation:</strong> Full-period premiums were highest in North East (63.33%), Wales (47.34%) and North West (40.28%); lowest in London (7.77%). North East led annually (60.05%–66.77%); London varied from 0.80% in 2022 to 18.10% in 2024 and 8.76% in 2025.</div></li>
-<li><div align="justify">Premiums widened in six regions in 2020–2025, led by South West (14.23% to 20.55%), followed by South East and East of England.</div></li>
-<li><div align="justify"><strong>Development screening:</strong> Terraced new-build premiums in Wales and North West were 60.96% and 44.82% overall. Annual premiums narrowed in 2023–2025 but remained substantial (53.37%, 38.76% in 2025). Stronger terraced price growth also supports local feasibility assessment.</div></li>
-<li><div align="justify"><strong>Pricing feasibility risks:</strong> North West and West Midlands flat premiums were 65.96% and 61.83% overall, reaching 88.86% and 84.89% in 2025. High relative prices coexist with weakness in the wider flat market and do not establish demand or margins.</div></li>
-<li><div align="justify"><strong>Recorded activity:</strong> In 2023–2025, existing sales grew 17.70%; new-build volume fell 49.95% and share dropped from 11.32% to 5.15%. Recent new-build volumes may be understated due to longer registration delays for new titles (HM Land Registry); the size of this effect is unknown.</div></li>
+<li><div align="left"><strong>Transaction composition:</strong> Detached made up 47.32% of new-build versus 24.84% of existing sales in 2025. The larger detached share may partly explain the overall premium despite the detached new-build discount; its effect is not isolated.</div></li>
+<li><div align="left"><strong>Regional variation:</strong> Full-period premiums were highest in North East (63.33%), Wales (47.34%) and North West (40.28%); lowest in London (7.77%). North East led annually (60.05%–66.77%); London varied from 0.80% in 2022 to 18.10% in 2024 and 8.76% in 2025.</div></li>
+<li><div align="left">Premiums widened in six regions in 2020–2025, led by South West (14.23% to 20.55%), followed by South East and East of England.</div></li>
+<li><div align="left"><strong>Development screening:</strong> Terraced new-build premiums in Wales and North West were 60.96% and 44.82% overall. Annual premiums narrowed in 2023–2025 but remained substantial (53.37%, 38.76% in 2025). Stronger terraced price growth also supports local feasibility assessment.</div></li>
+<li><div align="left"><strong>Pricing feasibility risks:</strong> North West and West Midlands flat premiums were 65.96% and 61.83% overall, reaching 88.86% and 84.89% in 2025. High relative prices coexist with weakness in the wider flat market and do not establish demand or margins.</div></li>
+<li><div align="left"><strong>Recorded activity:</strong> In 2023–2025, existing sales grew 17.70%; new-build volume fell 49.95% and share dropped from 11.32% to 5.15%. Recent new-build volumes may be understated due to longer registration delays for new titles (HM Land Registry); the size of this effect is unknown.</div></li>
 </ul>
 
 <p><strong>Build status and recorded activity</strong></p>
@@ -355,7 +355,7 @@
 
 ### 4. Regional Market Performance
 
-<p align="justify">National benchmarks conceal local differences. Regional analysis compares market size, growth, recovery drivers and recurring sales patterns.</p>
+<p align="left">National benchmarks conceal local differences. Regional analysis compares market size, growth, recovery drivers and recurring sales patterns.</p>
 
 #### Median Sale Price by Region — growth leaders differ from price leaders
 
@@ -415,7 +415,7 @@
 </tr>
 </table>
 
-<p align="justify">For operational planning, distinguish exceptional transaction peaks from recurring regional patterns, as illustrated by March 2025.</p>
+<p align="left">For operational planning, distinguish exceptional transaction peaks from recurring regional patterns, as illustrated by March 2025.</p>
 
 #### Average Monthly Transaction Volume by Region — exceptional peaks obscure recurring seasonality
 
@@ -438,60 +438,60 @@
 </table>
 
 <ul>
-<li><div align="justify"><strong>Seasonality sensitivity:</strong> March and June peaks coincide with exceptional tax-deadline activity; Wales has separate Land Transaction Tax rules. The 2022–2024 comparison excludes the 2020 pandemic disruption and the major 2021/2025 tax-deadline spikes; it is not a formal adjustment for other market conditions.</div></li>
+<li><div align="left"><strong>Seasonality sensitivity:</strong> March and June peaks coincide with exceptional tax-deadline activity; Wales has separate Land Transaction Tax rules. The 2022–2024 comparison excludes the 2020 pandemic disruption and the major 2021/2025 tax-deadline spikes; it is not a formal adjustment for other market conditions.</div></li>
 </ul>
 
 <p><strong>Recurring seasonality, 2022–2024</strong></p>
 <a href="assets/tables/recurring-seasonality-20222024.png"><img src="assets/tables/recurring-seasonality-20222024.png" width="680" alt="Selected SQL result rows and columns: Region | AdjustedPeakMonth | AdjustedLowestMonth | JanuaryAverage2022_2024 | AugustAverage2022_2024 | AugustVsJanuaryPct; Overall Market | 8 | 1 | 52999 | 74868 | 41.26; South East | 8 | 1 | 8967 | 12660 | 41.18; North West | 8 | 1 | 6762 | 9420 | 39.30; East of England | 8 | 1 | 6000 | 8508 | 41.80; South West | 10 | 1 | 5816 | 8229 | 41.50; London | 8 | 1 | 5905 | 8466 | 43.38; Yorkshire and The Humber | 8 | 1 | 5076 | 6968 | 37.26; West Midlands | 8 | 1 | 4735 | 6692 | 41.32; East Midlands | 8 | 1 | 4492 | 6537 | 45.52; Wales | 10 | 1 | 2692 | 3797 | 41.02; North East | 8 | 1 | 2552 | 3591 | 40.71"></a>
 
-<p align="justify"><em>Month values use calendar month numbers (1 = January, 8 = August, 10 = October). Adjusted refers to the 2022–2024 restricted period, not formal seasonal adjustment.</em></p>
+<p align="left"><em>Month values use calendar month numbers (1 = January, 8 = August, 10 = October). Adjusted refers to the 2022–2024 restricted period, not formal seasonal adjustment.</em></p>
 
-<p align="justify">In 2022–2024, August led eight regions; October led Wales and the South West; January was weakest everywhere. Overall August averaged 74,868 versus January’s 52,999 (+41.26%). These historical completion patterns can inform capacity and campaign planning when combined with internal enquiry-to-completion lead times.</p>
+<p align="left">In 2022–2024, August led eight regions; October led Wales and the South West; January was weakest everywhere. Overall August averaged 74,868 versus January’s 52,999 (+41.26%). These historical completion patterns can inform capacity and campaign planning when combined with internal enquiry-to-completion lead times.</p>
 
 ## Recommendations
 
 ### 1. Align growth and capital plans with market activity
 
 <ul>
-<li><div align="justify">Managing Directors and Finance Directors: Set base-case and downside assumptions using all three market metrics. Stress-test revenue, sales rates and holding periods: 2025 volume was 28.31% below 2021 despite median prices rising 6.88%.</div></li>
-<li><div align="justify">Managing Directors, Finance Directors and Property Investment Managers: Agree return thresholds, exposure limits and development approval criteria. Compare actual sales, portfolio exposure, returns and development pipeline with market benchmarks; account for tax spikes and registration delays before approving, deferring or revising commitments.</div></li>
+<li><div align="left">Managing Directors and Finance Directors: Set base-case and downside assumptions using all three market metrics. Stress-test revenue, sales rates and holding periods: 2025 volume was 28.31% below 2021 despite median prices rising 6.88%.</div></li>
+<li><div align="left">Managing Directors, Finance Directors and Property Investment Managers: Agree return thresholds, exposure limits and development approval criteria. Compare actual sales, portfolio exposure, returns and development pipeline with market benchmarks; account for tax spikes and registration delays before approving, deferring or revising commitments.</div></li>
 </ul>
 
 ### 2. Set realistic benchmarks for market recovery
 
 <ul>
-<li><div align="justify">Estate Agency Branch Managers and Residential Sales Managers: Use full-year (+2.17%) and March-excluded (−6.85%) growth as alternative market scenarios, not monthly target rates. Set monthly targets against local seasonal baselines and the internal pipeline; investigate listing availability, enquiries and conversion where performance lags, before changing targets or capacity.</div></li>
-<li><div align="justify">Land and Development Managers: Combine local price and volume benchmarks; test slower sales, longer holding periods and delayed completions against capital approval criteria.</div></li>
+<li><div align="left">Estate Agency Branch Managers and Residential Sales Managers: Use full-year (+2.17%) and March-excluded (−6.85%) growth as alternative market scenarios, not monthly target rates. Set monthly targets against local seasonal baselines and the internal pipeline; investigate listing availability, enquiries and conversion where performance lags, before changing targets or capacity.</div></li>
+<li><div align="left">Land and Development Managers: Combine local price and volume benchmarks; test slower sales, longer holding periods and delayed completions against capital approval criteria.</div></li>
 </ul>
 
 ### 3. Prioritise stronger house segments and investigate flat underperformance
 
 <ul>
-<li><div align="justify">Land and Development Managers: Screen semi-detached and terraced opportunities in Wales and the North West for local feasibility. Both types exceeded 30% median price growth in these two regions in 2020–2025 and together accounted for 74.48% of net national volume recovery in 2023–2025. Test local sales rates, acquisition costs, achievable prices and returns against approval thresholds.</div></li>
-<li><div align="justify">Estate Agency Branch Managers and Residential Valuers: Flat/maisonette volume and value fell nationally by 4.74% and 9.74% in 2023–2025, with London accounting for 63.20% of the net value decline. Benchmark listing-to-sale conversion, achieved prices and time on market against local comparables. If gaps are confirmed, test revised pricing or work with Marketing Managers to trial buyer campaigns; track the same measures.</div></li>
+<li><div align="left">Land and Development Managers: Screen semi-detached and terraced opportunities in Wales and the North West for local feasibility. Both types exceeded 30% median price growth in these two regions in 2020–2025 and together accounted for 74.48% of net national volume recovery in 2023–2025. Test local sales rates, acquisition costs, achievable prices and returns against approval thresholds.</div></li>
+<li><div align="left">Estate Agency Branch Managers and Residential Valuers: Flat/maisonette volume and value fell nationally by 4.74% and 9.74% in 2023–2025, with London accounting for 63.20% of the net value decline. Benchmark listing-to-sale conversion, achieved prices and time on market against local comparables. If gaps are confirmed, test revised pricing or work with Marketing Managers to trial buyer campaigns; track the same measures.</div></li>
 </ul>
 
 ### 4. Differentiate new-build pricing and assess development feasibility
 
 <ul>
-<li><div align="justify">New Homes Sales Managers and Development Managers: Benchmark comparable new and existing homes by type, location and specification. Full-period prices ranged from a 5.52% detached discount to a 51.56% flat premium. Test segment-specific prices against reservations, achieved prices and margins; avoid uniform premiums, especially for detached schemes and weaker flat markets.</div></li>
-<li><div align="justify">Development Managers and Commercial Managers: Assess terraced schemes in Wales and the North West, where full-period new-build premiums were 60.96% and 44.82% respectively. Assess semi-detached schemes separately using type-specific comparables. Test land and construction costs, achievable local prices, sales rates and margins; advance only proposals meeting approval criteria.</div></li>
-<li><div align="justify">Development Managers and New Homes Sales Managers: Reconcile the 49.95% decline in recorded new-build volume with internal reservations, cancellations, completions and registration status. Compare periods at similar registration maturity where possible, working with conveyancing teams and sales progression staff to distinguish delayed registrations from weaker completed sales. If conversion is weaker, test targeted incentives with Commercial Managers and Finance Directors; track conversion, cancellation rates and net margin before scaling.</div></li>
+<li><div align="left">New Homes Sales Managers and Development Managers: Benchmark comparable new and existing homes by type, location and specification. Full-period prices ranged from a 5.52% detached discount to a 51.56% flat premium. Test segment-specific prices against reservations, achieved prices and margins; avoid uniform premiums, especially for detached schemes and weaker flat markets.</div></li>
+<li><div align="left">Development Managers and Commercial Managers: Assess terraced schemes in Wales and the North West, where full-period new-build premiums were 60.96% and 44.82% respectively. Assess semi-detached schemes separately using type-specific comparables. Test land and construction costs, achievable local prices, sales rates and margins; advance only proposals meeting approval criteria.</div></li>
+<li><div align="left">Development Managers and New Homes Sales Managers: Reconcile the 49.95% decline in recorded new-build volume with internal reservations, cancellations, completions and registration status. Compare periods at similar registration maturity where possible, working with conveyancing teams and sales progression staff to distinguish delayed registrations from weaker completed sales. If conversion is weaker, test targeted incentives with Commercial Managers and Finance Directors; track conversion, cancellation rates and net margin before scaling.</div></li>
 </ul>
 
 ### 5. Evaluate regional opportunities and concentration risk
 
 <ul>
-<li><div align="justify">Property Investment Managers and Acquisitions Managers: Screen Wales, the North West and Yorkshire and the Humber for local due diligence; 2020–2025 median growth (25.43%, 25.00%, 22.86%) exceeded the market (14.56%). North West value recovery combined volume +9.32% and mean price +6.98%. Assess costs, yields, local sales rates and portfolio fit before reallocating; avoid relying on price growth alone.</div></li>
-<li><div align="justify">Property Asset and Portfolio Managers: Benchmark actual portfolio exposure by region and property type against market concentration (London and South East contributed 42.14% of market value; detached homes contributed 36.55%). Market shares are not the organisation’s own exposure. Stress-test lower prices, slower disposals and longer holding periods; assess flat yields, ownership costs and resale prospects before increasing exposure. Revise priorities where actual portfolio risks exceed agreed limits.</div></li>
+<li><div align="left">Property Investment Managers and Acquisitions Managers: Screen Wales, the North West and Yorkshire and the Humber for local due diligence; 2020–2025 median growth (25.43%, 25.00%, 22.86%) exceeded the market (14.56%). North West value recovery combined volume +9.32% and mean price +6.98%. Assess costs, yields, local sales rates and portfolio fit before reallocating; avoid relying on price growth alone.</div></li>
+<li><div align="left">Property Asset and Portfolio Managers: Benchmark actual portfolio exposure by region and property type against market concentration (London and South East contributed 42.14% of market value; detached homes contributed 36.55%). Market shares are not the organisation’s own exposure. Stress-test lower prices, slower disposals and longer holding periods; assess flat yields, ownership costs and resale prospects before increasing exposure. Revise priorities where actual portfolio risks exceed agreed limits.</div></li>
 </ul>
 
 ### 6. Align sales and operational planning with recurring seasonality
 
 <ul>
-<li><div align="justify">Residential Sales and Marketing Managers: Evaluate local listing and buyer acquisition campaigns for semi-detached and terraced homes in South East, East of England and North West, where combined semi-detached and terraced volume rose by 10,578, 7,826 and 7,270 transactions respectively in 2023–2025. Confirm local enquiries, stock and conversion before committing spend. In London (2025 value −3.75%), benchmark comparable internal performance before testing revised listings or shifting budgets.</div></li>
-<li><div align="justify">Estate Agency Branch Managers and Sales Progression Managers: Plan branch and sales progression capacity ahead of late-summer/autumn completions. In 2022–2024, August led eight regions and January was weakest in all ten; August averaged 41.26% more transactions than January. Work with Sales and Marketing Managers to use local enquiry-to-completion lead times when scheduling listing and lead-generation campaigns ahead of expected completion peaks; test quieter-period campaigns and track qualified leads, cost per lead, conversion and completions.</div></li>
-<li><div align="justify">Estate Agency Branch Managers and Sales and Marketing Managers: Review campaigns monthly against seasonal baselines or comparison groups; track qualified leads, cost per lead, conversion and completed sales. New Homes Sales Managers and Commercial Managers should track achieved prices and margins; Property Investment and Asset Managers should track expected returns and exposure. Scale successful pilots, revise inconclusive trials and stop ineffective initiatives; feed outcomes into quarterly leadership reviews.</div></li>
+<li><div align="left">Residential Sales and Marketing Managers: Evaluate local listing and buyer acquisition campaigns for semi-detached and terraced homes in South East, East of England and North West, where combined semi-detached and terraced volume rose by 10,578, 7,826 and 7,270 transactions respectively in 2023–2025. Confirm local enquiries, stock and conversion before committing spend. In London (2025 value −3.75%), benchmark comparable internal performance before testing revised listings or shifting budgets.</div></li>
+<li><div align="left">Estate Agency Branch Managers and Sales Progression Managers: Plan branch and sales progression capacity ahead of late-summer/autumn completions. In 2022–2024, August led eight regions and January was weakest in all ten; August averaged 41.26% more transactions than January. Work with Sales and Marketing Managers to use local enquiry-to-completion lead times when scheduling listing and lead-generation campaigns ahead of expected completion peaks; test quieter-period campaigns and track qualified leads, cost per lead, conversion and completions.</div></li>
+<li><div align="left">Estate Agency Branch Managers and Sales and Marketing Managers: Review campaigns monthly against seasonal baselines or comparison groups; track qualified leads, cost per lead, conversion and completed sales. New Homes Sales Managers and Commercial Managers should track achieved prices and margins; Property Investment and Asset Managers should track expected returns and exposure. Scale successful pilots, revise inconclusive trials and stop ineffective initiatives; feed outcomes into quarterly leadership reviews.</div></li>
 </ul>
 
 ## Clarifying Questions, Assumptions and Caveats
