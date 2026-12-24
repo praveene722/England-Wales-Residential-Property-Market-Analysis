@@ -43,7 +43,8 @@
 <li><div align="justify">See the interactive dashboard: <a href="03_Dashboard/E%26W_Residential_Property_Market_Dashboard.xlsx">Excel dashboard</a>.</div></li>
 <li><div align="justify">See the raw data: <a href="01_Raw_Data/Data_Source.md">Data Source</a>.</div></li>
 <li><div align="justify">See the SQL queries for data preparation, cleaning, validation and modelling: <a href="02_Data_Preparation/">Data preparation</a>.</div></li>
-<li><div align="justify">See the SQL queries for the supporting analysis and calculations: <a href="04_Supporting_Analysis_and_Documentation/">Supporting analysis</a>.</div></li>
+<li><div align="justify">See the SQL queries for the supporting analysis and calculations: <a href="04_Supporting_Analysis/">Supporting analysis</a>.</div></li>
+<li><div align="justify">See the project setup and methodology, data quality checks, insights and recommendations: <a href="05_Documentation/E%26W_Residential_Property_Project_Documentation.xlsx">Project documentation</a>.</div></li>
 </ul>
 
 ## North Star Metrics
