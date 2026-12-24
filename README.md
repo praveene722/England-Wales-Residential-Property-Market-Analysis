@@ -56,7 +56,7 @@
 
 ## Executive Summary
 
-<p align="justify">The dataset for England and Wales contains 4,999,352 standard residential property transactions in 2020–2025 worth £1.79 trillion, with a median sale price of £282,500. The market experienced three distinct phases: expansion (2020–2021), contraction (2021–2023) and partial recovery (2023–2025). Despite rising prices, transaction volumes remained below their 2021 peak, with recovery varying considerably across property types, build statuses and regions. Exceptional fluctuations coinciding with tax deadlines in 2021 and 2025, alongside recurring seasonal patterns observed during 2022–2024, also have implications for commercial and operational planning.</p>
+<p align="justify">The analytical dataset for England and Wales contains 4,999,352 standard residential property transactions in 2020–2025 worth £1.79 trillion, with a median sale price of £282,500. The market experienced three distinct phases: expansion (2020–2021), contraction (2021–2023) and partial recovery (2023–2025). Despite rising prices, transaction volumes remained below their 2021 peak, with recovery varying considerably across property types, build statuses and regions. Exceptional fluctuations coinciding with tax deadlines in 2021 and 2025, alongside recurring seasonal patterns observed during 2022–2024, also have implications for commercial and operational planning.</p>
 
 ### Key Findings
 
@@ -107,7 +107,7 @@
 <td width="40%" valign="middle">
 
 <ul>
-<li><div align="left"><strong>Growth and stabilisation:</strong> Annual median prices rose 14.56% (£257,500 in 2020 to £295,000 in 2025). Growth peaked in 2021 (7.18%) and 2022 (5.07%). After a 1.21% decline in 2023, growth stayed below 2% in 2024–2025. The ONS’s January 2021 housing market analysis identified pent-up demand and temporary tax relief as likely contributors to the recovery and noted possible changes in housing preferences.</div></li>
+<li><div align="left"><strong>Growth and stabilisation:</strong> Annual median prices rose 14.56% (£257,500 in 2020 to £295,000 in 2025). Growth peaked in 2021 (7.18%) and 2022 (5.07%). After a 1.21% decline in 2023, growth stayed below 2% in 2024–2025. Pent-up demand, temporary tax relief and changing housing preferences may have contributed to the recovery (ONS, 2021).</div></li>
 <li><div align="left"><strong>Seasonality:</strong> Average monthly medians were higher in Q3 than Q1 in each year of 2022–2024, a period less affected by major pandemic and tax-deadline disruption.</div></li>
 <li><div align="left"><strong>Exceptional movements:</strong> The monthly median fell 37.31% from the six-year high (£335,000, June 2021) to the six-year low (£210,000, July 2021). Detached share fell from 31.54% to 19.94%, alongside lower medians in all four types.</div></li>
 </ul>
@@ -154,13 +154,13 @@
 </table>
 
 <ul>
-<li><div align="justify"><strong>Incomplete recovery:</strong> Volume fell 34.85% to 708,010 in 2023, recovering 10.05% by 2025 but remaining 28.31% below 2021. Semi-detached and terraced homes led recovery; the South East and East of England contributed 35.45% of net growth. The Bank of England’s November 2023 Monetary Policy Report identified higher borrowing costs as a contributor to weaker housing activity.</div></li>
+<li><div align="justify"><strong>Incomplete recovery:</strong> Volume fell 34.85% to 708,010 in 2023, recovering 10.05% by 2025 but remaining 28.31% below 2021. Semi-detached and terraced homes led recovery; the South East and East of England contributed 35.45% of net growth. Higher borrowing costs may have contributed to weaker housing activity (Bank of England, November 2023).</div></li>
 </ul>
 
 <p align="justify">Anomaly screening ranked all 72 months and compared MoM and YoY growth. March 2025 ranked fourth (123,129; +88.60% from February), followed by April’s 72.55% fall. In the 2021–2025 year-on-year comparisons, March 2025 was the only month whose exclusion from both comparison years reversed the direction of annual growth.</p>
 
 <ul>
-<li><div align="justify"><strong>2025 growth sensitivity:</strong> March added 64,723 transactions YoY against annual net growth of 16,512 (391.98% of net annual growth, as the other 11 months together offset much of the increase). March volume rose 110.82%, consistent with the March 2025 UK House Price Index’s suggested explanation of purchases being brought forward ahead of England’s April Stamp Duty changes. London’s volume rose 168.66%; London and the South East contributed 35.17% of March growth.</div></li>
+<li><div align="justify"><strong>2025 growth sensitivity:</strong> March added 64,723 transactions YoY against annual net growth of 16,512 (391.98% of net annual growth, as the other 11 months together offset much of the increase). March volume rose 110.82%, potentially reflecting purchases brought forward ahead of England’s April Stamp Duty changes (UK HPI, March 2025). London’s volume rose 168.66%; London and the South East contributed 35.17% of March growth.</div></li>
 </ul>
 
 <table width="100%">
@@ -238,7 +238,7 @@
 
 <ul>
 <li><div align="left"><strong>Price leaders:</strong> Detached medians remained highest (£360,000 in 2020; £421,000 in 2025), stabilising after 2022. Terraced (+21.83%) and semi-detached (+20.61%) growth outpaced detached (+16.94%).</div></li>
-<li><div align="left"><strong>Flat underperformance:</strong> Flats/maisonettes grew 4.35%; their 16.75% premium over terraced homes in 2020 disappeared by 2025 (both £240,000). The Bank of England’s 2021 research on pandemic-era demand for more space provides context for the early divergence, not an explanation for the entire six-year period.</div></li>
+<li><div align="left"><strong>Flat underperformance:</strong> Flats/maisonettes grew 4.35%; their 16.75% premium over terraced homes in 2020 disappeared by 2025 (both £240,000). Pandemic-era demand for more space may help explain the early divergence (Bank of England, 2021), not the entire six-year trend.</div></li>
 <li><div align="left"><strong>Regional differences:</strong> North West and Wales led terraced (32.00%, 30.95%) and semi-detached (30.56%, 30.30%) growth. Flats lagged houses everywhere; only London declined (−1.40%).</div></li>
 </ul>
 
@@ -346,7 +346,7 @@
 <li><div align="justify">Premiums widened in six regions in 2020–2025, led by South West (14.23% to 20.55%), followed by South East and East of England.</div></li>
 <li><div align="justify"><strong>Development screening:</strong> Terraced new-build premiums in Wales and North West were 60.96% and 44.82% overall. Annual premiums narrowed in 2023–2025 but remained substantial (53.37%, 38.76% in 2025). Stronger terraced price growth also supports local feasibility assessment.</div></li>
 <li><div align="justify"><strong>Pricing feasibility risks:</strong> North West and West Midlands flat premiums were 65.96% and 61.83% overall, reaching 88.86% and 84.89% in 2025. High relative prices coexist with weakness in the wider flat market and do not establish demand or margins.</div></li>
-<li><div align="justify"><strong>Recorded activity:</strong> In 2023–2025, existing sales grew 17.70%; new-build volume fell 49.95% and share dropped from 11.32% to 5.15%. HM Land Registry’s data quality assessment notes longer registration delays for new titles, so recent new-build volumes may be understated; the size of this effect is unknown.</div></li>
+<li><div align="justify"><strong>Recorded activity:</strong> In 2023–2025, existing sales grew 17.70%; new-build volume fell 49.95% and share dropped from 11.32% to 5.15%. Recent new-build volumes may be understated due to longer registration delays for new titles (HM Land Registry); the size of this effect is unknown.</div></li>
 </ul>
 
 <p><strong>Build status and recorded activity</strong></p>
@@ -525,7 +525,7 @@
 <td width="50%" valign="top">
 
 <ul>
-<li><div align="left"><strong>Scope and coverage:</strong> England and Wales (nine English regions and Wales), 1 January 2020–31 December 2025; 4,999,352 transaction-level observations in the cleaned dataset. Category A standard price-paid sales cover detached, semi-detached, terraced and flat/maisonette properties. Adding Category B within these types raised volume 12.83% and value 9.77%, reducing median price 3.36%. Including all property types (including Other) raised volume 19.60% and value 31.85%, reducing median price 3.01%, relative to Category A. Under HM Land Registry’s Price Paid Data definitions, Category A covers standard price-paid transactions; Category B covers additional transaction circumstances and Other is not limited to standard residential property. Category A therefore preserves a consistent analytical scope. IDs were not explicitly deduplicated. Registration delays may leave recent data, particularly new builds and 2025, incomplete or subject to revision.</div></li>
+<li><div align="left"><strong>Scope and coverage:</strong> England and Wales (nine English regions and Wales), 1 January 2020–31 December 2025; 4,999,352 transaction-level observations in the cleaned analytical dataset. Category A standard price-paid sales cover detached, semi-detached, terraced and flat/maisonette properties. Adding Category B within these types raised volume 12.83% and value 9.77%, reducing median price 3.36%. Including all property types (including Other) raised volume 19.60% and value 31.85%, reducing median price 3.01%, relative to Category A. Category A covers standard price-paid transactions; Category B covers additional transaction circumstances, and Other is not limited to standard residential property (HM Land Registry). Category A therefore preserves a consistent analytical scope. IDs were not explicitly deduplicated. Registration delays may leave recent data, particularly new builds and 2025, incomplete or subject to revision.</div></li>
 <li><div align="left"><strong>Pricing and samples:</strong> Nominal medians and unadjusted premiums do not control for inflation, size, condition, specification or precise location. Sales mix and small samples affect comparisons. Prices range from £1 to £74,933,000. The 1.5× IQR rule flags 282,510 transactions (5.65%) above £782,000; the flags identify statistical outliers for review rather than prove errors. Extreme positive prices remain in scope; medians limit their influence, while totals remain sensitive to unusually high prices.</div></li>
 <li><div align="left"><strong>Seasonality:</strong> Pandemic restrictions and tax deadlines affect monthly averages. March-excluded and 2022–2024 comparisons test sensitivity, not formal seasonal adjustment or definitive demand.</div></li>
 </ul>
