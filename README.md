@@ -26,7 +26,7 @@
 
 ## Project Background
 
-<p align="left">This analysis uses HM Land Registry Price Paid Data (2020–2025) to help senior leadership at housebuilders, residential property investment and asset managers, land and development managers, and residential estate agency and new homes sales professionals assess residential property prices, sales activity and transaction value across England and Wales.</p>
+<p align="left">This analysis uses HM Land Registry Price Paid Data (2020–2025) to help senior leadership at housebuilders, property investment and asset managers, land and development managers, and estate agency and sales professionals assess residential property prices, sales activity and transaction value across England and Wales.</p>
 
 ### Business Objectives
 
